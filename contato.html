@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<!--
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: Vida Animal - Répteis
+Aluno 1: Lucas Antonio dos Santos - RA: 251577
+Aluno 2: Thalita Cristina Fim Ricardo - RA: 252146
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+-->
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Escamoso - Contato</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand titulo-gradiente fw-bold" href="index.html">Mundo Escamoso</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contato.html">Contato</a></li>
+                        <li class="nav-item ms-lg-3">
+                            <button id="btnTema" class="btn btn-sm btn-outline-light">Alternar Tema</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="mt-5 pt-5 pb-5 container animado">
+        <div class="row bg-white p-4 rounded shadow">
+            <div class="col-md-6 mb-4">
+                <h1 class="mb-3">Fale Conosco</h1>
+                <p>Tem dúvidas, sugestões ou quer fazer uma parceria acadêmica? Preencha o formulário abaixo.</p>
+                
+                <form id="formContato" action="#" method="post">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label fw-bold">Nome completo:</label>
+                        <input type="text" id="nome" name="nome" class="form-control" required placeholder="Digite seu nome">
+                    </div>
+                
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-bold">E-mail:</label>
+                        <input type="email" id="email" name="email" class="form-control" required placeholder="seu@email.com">
+                    </div>
+                
+                    <div class="mb-3">
+                        <label for="telefone" class="form-label fw-bold">Telefone:</label>
+                        <input type="tel" id="telefone" name="telefone" class="form-control" placeholder="(00) 00000-0000" pattern="\(\d{2}\)\s\d{4,5}-\d{4}">
+                    </div>
+                
+                    <div class="mb-3">
+                        <label for="assunto" class="form-label fw-bold">Assunto:</label>
+                        <select id="assunto" name="assunto" class="form-select" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="duvida">Dúvida sobre Espécies</option>
+                            <option value="parceria">Parceria de Pesquisa</option>
+                            <option value="sugestao">Sugestão de Conteúdo</option>
+                        </select>
+                    </div>
+                
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label fw-bold">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" class="form-control" rows="5" required placeholder="Escreva sua mensagem aqui..."></textarea>
+                    </div>
+                
+                    <button type="submit" class="btn btn-gradiente">Enviar Mensagem</button>
+                    <button type="reset" class="btn btn-secondary">Limpar</button>
+                </form>
+            </div>
+
+            <div class="col-md-6">
+                <h2 class="mb-3 h4">Nossa Localização Base</h2>
+                <p>Sede Fictícia do Instituto Herpetológico Mundo Escamoso.</p>
+                <div class="ratio ratio-4x3 mb-4 rounded overflow-hidden shadow-sm">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.065608674902!2d-46.65298398450125!3d-23.566060467652756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1680000000000!5m2!1spt-BR!2sbr" 
+                        allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <h5>Informações de Contato</h5>
+                <ul class="list-unstyled">
+                    <li> Endereço: Av. dos Répteis Fictícia, 1234 - Natureza, SP</li>
+                    <li> Telefone: (11) 1234-5678</li>
+                    <li> E-mail: contato@mundoescamoso.com.br</li>
+                    <li class="mt-2">
+                        <a href="#" class="text-decoration-none"> Instagram</a> | 
+                        <a href="#" class="text-decoration-none"> X(Twitter)</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape flex-rodape">
+        <div class="container text-center">
+            <p>Projeto desenvolvido para a AF - Linguagens de Programação.</p>
+            <p>Aluno 1: Lucas Antonio dos Santos - RA: 251577 | Aluno 2: Thalita Cristina Fim Ricardo - RA: 252146</p>
+            <p>© 2026 Mundo Escamoso - Projeto acadêmico sem fins comerciais.</p>
+        </div>
+    </footer>
+
+    <button id="btnTopo" class="btn-topo">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>

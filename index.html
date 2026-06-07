@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<!--
+AF - Avaliação Final - Linguagens de Programação
+Tema do Projeto: Vida Animal - Répteis
+Aluno 1: Lucas Antonio dos Santos - RA: 251577
+Aluno 2: Thalita Cristina Fim Ricardo - RA: 252146
+Professor: Abimael de Oliveira
+Data de entrega: 07/06
+-->
+
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Escamoso - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand titulo-gradiente fw-bold" href="index.html">Mundo Escamoso</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                        <li class="nav-item ms-lg-3">
+                            <button id="btnTema" class="btn btn-sm btn-outline-light">Alternar Tema</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero pt-0 pb-0">
+            <div id="carouselHome" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="./img/banner-01.jpg" class="d-block w-100" alt="Iguana verde em galho">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-3 rounded">
+                            <h2>Fascinantes e Adaptáveis</h2>
+                            <p>Descubra como os répteis dominaram os mais diversos ecossistemas.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./img/banner-02.jpg" class="d-block w-100" alt="Serpente exótica">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-3 rounded">
+                            <h2>Predadores Furtivos</h2>
+                            <p>A incrível biologia das serpentes e seus métodos de caça.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./img/banner-03.jpg" class="d-block w-100" alt="Tartaruga marinha">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-3 rounded">
+                            <h2>Gigantes Gentis</h2>
+                            <p>Os segredos das tartarugas marinhas e seu ciclo de vida.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselHome" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselHome" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </section>
+
+        <section class="apresentacao container text-center animado">
+            <h1 class="mb-4">Bem-vindo ao Universo dos Répteis</h1>
+            <p class="lead">Nossa plataforma é dedicada à exploração da herpetologia. Aqui, você aprenderá sobre lagartos, serpentes, quelônios e crocodilianos de forma interativa e visual.</p>
+        </section>
+
+        <section class="destaques bg-light py-5">
+            <div class="container">
+                <h2 class="text-center mb-5">Destaques da Semana</h2>
+                <div class="area-destaques">
+                    <article class="card-destaque">
+                        <div class="card card-personalizado h-100">
+                            <div class="overflow-hidden">
+                                <img src="./img/repteis-01.jpg" class="card-img-top img-efeito" alt="Camaleão mudando de cor">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Camaleões e a Camuflagem</h3>
+                                <p class="card-text">Entenda como funciona a biologia por trás da mudança de cores incrível destes animais.</p>
+                                <a href="galeria.html" class="mt-auto btn btn-gradiente text-white">Ver na Galeria</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card-destaque">
+                        <div class="card card-personalizado h-100">
+                            <div class="overflow-hidden">
+                                <img src="./img/repteis-02.jpg" class="card-img-top img-efeito" alt="Crocodilo na água">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Fósseis Vivos</h3>
+                                <p class="card-text">Descubra por que os crocodilianos sobreviveram à extinção dos dinossauros.</p>
+                                <a href="galeria.html" class="mt-auto btn btn-gradiente text-white">Ver na Galeria</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape flex-rodape">
+        <div class="container text-center">
+            <p>Projeto desenvolvido para a AF - Linguagens de Programação.</p>
+            <p>Aluno 1: Lucas Antonio dos Santos - RA: 251577 | Aluno 2: Thalita Cristina Fim Ricardo - RA: 252146</p>
+            <p>© 2026 Mundo Escamoso - Projeto acadêmico sem fins comerciais.</p>
+        </div>
+    </footer>
+
+    <button id="btnTopo" class="btn-topo" title="Voltar ao topo">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
